@@ -61,7 +61,6 @@ const catalogData = {
           description: "Impermeabilizante Sinteplast línea Recuplast Techos para techos.",
           whatsappDescription: "de impermeabilizante marca Sinteplast línea Recuplast Techos para techos"
         }
-        }
       ]
     },
     { name: "Membranas líquidas", placeholder: true },
