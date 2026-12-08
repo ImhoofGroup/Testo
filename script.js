@@ -47,11 +47,20 @@ const catalogData = {
       group: "Impermeabilizantes",
       products: [
         {
-          id: "sinteplast-recuplast",
-          name: "Impermeabilizante Sinteplast línea Recuplast",
+          id: "sinteplast-recuplast-frentes",
+          name: "Impermeabilizante Sinteplast línea Recuplast para frentes",
           image: "imagenes/sinteplast-recuplast.jpeg",
-          description: "Lata impermeabilizante marca Sinteplast línea Recuplast para exteriores.",
-          whatsappDescription: "de impermeabilizante marca Sinteplast línea Recuplast para exteriores"
+          description: "Impermeabilizante Sinteplast línea Recuplast para frentes.",
+          whatsappDescription: "de impermeabilizante marca Sinteplast línea Recuplast para frentes"
+        },
+        {
+          id: "sinteplast-recuplast-techos",
+          name: "Impermeabilizante Sinteplast línea Recuplast Techos",
+          image: "imagenes/sinteplast-recuplast-techos.jpeg",
+          unit: "balde",
+          description: "Impermeabilizante Sinteplast línea Recuplast Techos para techos.",
+          whatsappDescription: "de impermeabilizante marca Sinteplast línea Recuplast Techos para techos"
+        }
         }
       ]
     },
@@ -61,7 +70,16 @@ const catalogData = {
   "Pinturas y revestimientos": [
     {
       group: "Pinturas para Interiores y Exteriores",
-      products: []
+      products: [
+        {
+          id: "sherwin-williams-loxon-cielorrasos-mate",
+          name: "Sherwin-Williams Loxon Cielorrasos Mate",
+          image: "imagenes/sherwin-williams-loxon-cielorrasos-mate.jpeg",
+          unit: "balde",
+          description: "Látex antihongo y anticondensante Sherwin-Williams Loxon Cielorrasos Mate, color blanco, contenido neto 20 litros.",
+          whatsappDescription: "de látex antihongo y anticondensante marca Sherwin-Williams línea Loxon Cielorrasos Mate, color blanco, balde de 20 litros"
+        }
+      ]
     },
     {
       group: "Revestimientos",
@@ -136,7 +154,8 @@ let selectedQuantity = 1;
 let lastCatalogTrigger = null;
 
 function formatProductPurchaseMessage(product, qty) {
-  const unit = qty === 1 ? "lata" : "latas";
+  const productUnit = product.unit || "lata";
+  const unit = qty === 1 ? productUnit : (productUnit === "balde" ? "baldes" : "latas");
   return `Hola, quiero realizar una compra de ${qty} ${unit} ${product.whatsappDescription}. Precio por favor.`;
 }
 
