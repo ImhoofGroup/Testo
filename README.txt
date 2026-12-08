@@ -39,3 +39,11 @@ PUBLICAR GRATIS EN GITHUB PAGES
    y carpeta "/ (root)", y tocá "Save".
 7. En unos minutos el sitio quedará publicado en:
    https://TU-USUARIO.github.io/imhoof-group/
+
+
+PRODUCTOS INCORPORADOS - IMÁGENES PENDIENTES
+--------------------------------------------
+- Sinteplast Recuplast Techos: imagen esperada en imagenes/sinteplast-recuplast-techos.jpeg
+- Sherwin-Williams Loxon Cielorrasos Mate: imagen esperada en imagenes/sherwin-williams-loxon-cielorrasos-mate.jpeg
+
+Los dos productos ya están incorporados en script.js y ubicados en sus categorías correspondientes. Si esos archivos de imagen todavía no están en la carpeta imagenes/, las tarjetas y el detalle mostrarán la referencia de imagen rota hasta que se suban los archivos con esos nombres exactos. El producto Recuplast para frentes se conserva como producto independiente.
