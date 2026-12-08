@@ -56,7 +56,7 @@ const catalogData = {
         {
           id: "sinteplast-recuplast-techos",
           name: "Impermeabilizante Sinteplast línea Recuplast Techos",
-          image: "imagenes/sinteplast-recuplast-techos.jpeg",
+          image: "imagenessinteplast-recuplast-techos.jpg",
           unit: "balde",
           description: "Impermeabilizante Sinteplast línea Recuplast Techos para techos.",
           whatsappDescription: "de impermeabilizante marca Sinteplast línea Recuplast Techos para techos"
@@ -73,7 +73,7 @@ const catalogData = {
         {
           id: "sherwin-williams-loxon-cielorrasos-mate",
           name: "Sherwin-Williams Loxon Cielorrasos Mate",
-          image: "imagenes/sherwin-williams-loxon-cielorrasos-mate.jpeg",
+          image: "imagenessherwin-williams-loxon-cielorrasos-mate.jpg",
           unit: "balde",
           description: "Látex antihongo y anticondensante Sherwin-Williams Loxon Cielorrasos Mate, color blanco, contenido neto 20 litros.",
           whatsappDescription: "de látex antihongo y anticondensante marca Sherwin-Williams línea Loxon Cielorrasos Mate, color blanco, balde de 20 litros"
