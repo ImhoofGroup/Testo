@@ -60,6 +60,30 @@ const catalogData = {
           unit: "balde",
           description: "Impermeabilizante Sinteplast línea Recuplast Techos para techos.",
           whatsappDescription: "de impermeabilizante marca Sinteplast línea Recuplast Techos para techos"
+        },
+        {
+          id: "venier-supercapa-membrana-poliuretanica",
+          name: "Venier Supercapa Membrana Poliuretánica",
+          image: "imagenes/venier-supercapa-membrana-poliuretanica.jpg",
+          unit: "balde",
+          description: "Membrana poliuretánica marca Venier línea Supercapa, contenido neto 20 kg.",
+          whatsappDescription: "de membrana poliuretánica marca Venier línea Supercapa, balde de 20 kg"
+        },
+        {
+          id: "venier-cauchogoma",
+          name: "Venier Cauchogoma Impermeabilizante con Poliuretano",
+          image: "imagenes/venier-cauchogoma-impermeabilizante.jpg",
+          unit: "balde",
+          description: "Impermeabilizante marca Venier línea Cauchogoma con poliuretano, contenido neto 20 kg.",
+          whatsappDescription: "de impermeabilizante marca Venier línea Cauchogoma con poliuretano, balde de 20 kg"
+        },
+        {
+          id: "megaflex-pintura-asfaltica",
+          name: "Megaflex Pintura Asfáltica",
+          image: "imagenes/megaflex-pintura-asfaltica.jpg",
+          unit: "lata",
+          description: "Pintura asfáltica marca Megaflex, contenido neto 18 litros.",
+          whatsappDescription: "de pintura asfáltica marca Megaflex, lata de 18 litros"
         }
       ]
     },
